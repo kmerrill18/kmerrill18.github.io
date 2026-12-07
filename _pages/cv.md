@@ -89,6 +89,7 @@ Summer 2021
 
 ## Publications  
 
+- **Kelsey Merrill**, Sarah Scheffler. Cryptology ePrint Archive, Paper 2026/2939. *Anonymous C2PA: Feasibility of Large-Scale Anonymous Image Provenance.* [https://eprint.iacr.org/2026/2939](https://eprint.iacr.org/2026/2939)
 - **Kelsey Merrill**, Anna Woo, Wenting Zheng, Sarah Scheffler. Cryptology ePrint Archive, Paper 2026/1567. *Zero Knowledge Barcode Decoding with Application to Private Online Attribute Verification.* [https://eprint.iacr.org/2026/1567](https://eprint.iacr.org/2026/1567)
 - **Kelsey Merrill**, Zachary Newman, Santiago Torres-Arias, Karen Sollins. CCS 2023. *Speranza: Usable, privacy-friendly software signing.* [https://doi.org/10.1145/3576915.3623200](https://doi.org/10.1145/3576915.3623200)
 
